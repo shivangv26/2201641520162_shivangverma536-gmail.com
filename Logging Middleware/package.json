@@ -1,0 +1,14 @@
+{
+  "name": "logging-middleware-solution",
+  "version": "1.0.0",
+  "description": "A reusable middleware for logging to a remote evaluation service.",
+  "main": "logger.js",
+  "scripts": {
+    "start": "node test.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.2"
+  }
+}
